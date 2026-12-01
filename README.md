@@ -1,4 +1,4 @@
-# hSystems v0.0.9
+# hSystems v0.0.10
 
 **hSystems** is an interstellar system pack for Kerbal Space Program.
 It's *very* early in development and uses many placeholder textures. Not currently suitable for gameplay.
